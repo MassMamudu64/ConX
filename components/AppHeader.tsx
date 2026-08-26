@@ -17,9 +17,9 @@ export function AppHeader({ active, backHref, backLabel = "Back" }: AppHeaderPro
               <ArrowLeft aria-hidden="true" size={19} />
             </Link>
           ) : null}
-          <Link className="brand" href="/circles" aria-label="S-Connect home">
-            <span className="brand-mark" aria-hidden="true">S</span>
-            <span>S-Connect</span>
+          <Link className="brand" href="/circles" aria-label="Con-X home">
+            <span className="brand-mark" aria-hidden="true">C</span>
+            <span>on-X</span>
           </Link>
         </div>
 
