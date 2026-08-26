@@ -675,6 +675,37 @@ h3 {
   padding: 4px 0 6px;
 }
 
+.circle-statuses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.live-status {
+  width: fit-content;
+  min-height: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 999px;
+  background: #edf2f0;
+  color: var(--text-soft);
+  padding: 4px 8px;
+  font-size: 0.7rem;
+  font-weight: 740;
+}
+
+.live-status.live {
+  background: #e8f5ef;
+  color: var(--success);
+}
+
+.live-status.offline {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
 .circle-title-group {
   min-width: 0;
   display: flex;
